@@ -29,7 +29,7 @@ class AuthController extends Controller
 
         $request->session()->regenerate();
 
-        return redirect()->intended(route('courses.index'));
+        return redirect()->intended(route('dashboard'));
     }
 
     public function showRegister()
@@ -49,7 +49,7 @@ class AuthController extends Controller
         Auth::login($user);
         $request->session()->regenerate();
 
-        return redirect()->intended(route('courses.index'));
+        return redirect()->intended(route('dashboard'));
     }
 
     public function logout(Request $request)

@@ -20,7 +20,7 @@
         </thead>
         <tbody id="student-table-body">
             <tr>
-                <td colspan="5">Loading students...</td>
+                <td colspan="5">No students found.</td>
             </tr>
         </tbody>
     </table>
