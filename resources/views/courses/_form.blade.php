@@ -1,0 +1,8 @@
+<div class="form-grid">
+    <label class="form-field form-wide"><span>Course name <b>*</b></span><input name="name" value="{{ old('name', $course->name ?? '') }}" required maxlength="150" placeholder="e.g. Full-Stack Web Development"></label>
+    <label class="form-field"><span>Category <b>*</b></span><input name="category" value="{{ old('category', $course->category ?? '') }}" required maxlength="80" placeholder="e.g. Development"></label>
+    <label class="form-field"><span>Duration <b>*</b></span><input name="duration" value="{{ old('duration', $course->duration ?? '') }}" required maxlength="80" placeholder="e.g. 8 weeks"></label>
+    <label class="form-field"><span>Difficulty <b>*</b></span><select name="difficulty" required>@foreach (['Easy', 'Medium', 'Hard'] as $level)<option value="{{ $level }}" @selected(old('difficulty', $course->difficulty ?? 'Easy') === $level)>{{ $level }}</option>@endforeach</select></label>
+    <label class="form-field"><span>Status <b>*</b></span><select name="is_active" required><option value="1" @selected((string) old('is_active', isset($course) ? (int) $course->is_active : 1) === '1')>Active — currently offered</option><option value="0" @selected((string) old('is_active', isset($course) ? (int) $course->is_active : 1) === '0')>Inactive — not currently offered</option></select></label>
+    <label class="form-field form-wide"><span>Description <b>*</b></span><textarea name="description" rows="5" required maxlength="2000" placeholder="What will students learn in this course?">{{ old('description', $course->description ?? '') }}</textarea><small>Give learners a brief overview of the course.</small></label>
+</div>
