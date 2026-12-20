@@ -8,12 +8,12 @@
 <title>{{ $title }} | Training Institute</title>
 @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
-<div class="flex min-h-screen flex-col md:flex-row">
+<body class="min-h-screen bg-gray-50 text-gray-800 antialiased">
+<div class="flex min-h-screen flex-col">
     <x-navbar />
 
     <div class="flex min-w-0 flex-1 flex-col">
-        <main class="flex-1 p-4 sm:p-6 lg:p-8">
+        <main class="flex-1 px-4 py-6 sm:px-6 lg:px-8">
             <div class="mx-auto w-full max-w-7xl">
                 <x-alert />
                 {{ $slot }}
